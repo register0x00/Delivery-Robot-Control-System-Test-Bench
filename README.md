@@ -23,6 +23,7 @@ If using the L298N driver with an external power supply, **ensure a common `GND`
 * **Motor / Status LEDs (`IN1`, `IN2`):** Pins `2` and `3`
 * **Mode Button:** Pin `7` (configured with `INPUT_PULLUP`)
 
+<img width="463" height="581" alt="2026-12-28_18-04-08" src="https://github.com/user-attachments/assets/52261f39-044d-4b20-9623-9eec31112219" />
 
 ## 🚀 How to Run
 1. Wire the button and LEDs (or L298N driver) to the corresponding pins defined in the `.ino` sketch.
